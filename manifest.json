@@ -1,0 +1,46 @@
+{
+  "aeroporto": {
+    "filename": "aeroporto.rar",
+    "version": 5
+  },
+  "balanco-comercial": {
+    "filename": "balanco-comercial.rar",
+    "version": 7
+  },
+  "ipca": {
+    "filename": "ipca.rar",
+    "version": 6
+  },
+  "iptu": {
+    "filename": "iptu.rar",
+    "version": 1
+  },
+  "pib": {
+    "filename": "pib.rar",
+    "version": 2
+  },
+  "porto": {
+    "filename": "porto.rar",
+    "version": 1
+  },
+  "ranking": {
+    "filename": "ranking.rar",
+    "version": 7
+  },
+  "empregos": {
+    "filename": "empregos.rar",
+    "version": 13
+  },
+  "empresas": {
+    "filename": "empresas.rar",
+    "version": 1
+  },
+  "itbi": {
+    "filename": "itbi.rar",
+    "version": 1
+  },
+  "capag": {
+    "filename": "capag.rar",
+    "version": 2
+  }
+}
